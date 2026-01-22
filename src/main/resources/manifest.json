@@ -1,0 +1,18 @@
+{
+  "Group": "me.mankings",
+  "Name": "FirstPlugin",
+  "Version": "1.0.0",
+  "Description": "My first Hytale Server plugin!",
+  "Authors": [
+    {
+      "Name": "Mankings"
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "me.mankings.FirstPlugin",
+  "IncludesAssetPack": true
+}
